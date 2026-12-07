@@ -196,10 +196,23 @@
     let name='';
     try{
       const raw=JSON.parse(localStorage.getItem('alps2026Session'));
-      if(raw?.sessionToken && raw?.displayName && raw?.sessionExpiresUTC && Date.parse(raw.sessionExpiresUTC)>Date.now() && PARTICIPANTS.includes(raw.displayName))name=raw.displayName;
+      if(raw?.sessionToken && raw?.displayName && raw?.sessionExpiresUTC && Date.parse(raw.sessionExpiresUTC)>Date.now()){
+        const signedInName=String(raw.displayName).trim();
+        const aliases={'Sara':'Sarah'};
+        const participant=aliases[signedInName]||signedInName;
+        if(PARTICIPANTS.includes(participant))name=participant;
+      }
     }catch{}
     if(!name){
       // Reuse the existing four-digit PIN login flow, rather than opening WhatsApp anonymously.
+      const rawSession=(()=>{try{return JSON.parse(localStorage.getItem('alps2026Session'))}catch{return null}})();
+      if(rawSession?.sessionToken && Date.parse(rawSession.sessionExpiresUTC)>Date.now()){
+        // Connected identity may use an alternate display name: explain mismatch instead of asking a logged-in person to log in again.
+        el('userChip')?.click();
+        if(el('loginTitle'))el('loginTitle').textContent='Identity mismatch in Christmas Operations.';
+        if(el('loginIntro'))el('loginIntro').textContent='You are signed in, but your displayed name does not match a competition participant. Use Log out / change user, then select your competition identity. The AI referee has no objection to aliases, merely unresolved database entries.';
+        return;
+      }
       el('userChip')?.click();
       if(el('loginTitle'))el('loginTitle').textContent='Identify yourself, potential champion.';
       if(el('loginIntro'))el('loginIntro').textContent='Before claiming glory, sign in with your name and PIN. The AI referee will score your evidence, assess your excuses, and may judge your choice of road-trip music. Harshly. Once signed in, tap Claim on WhatsApp again.';
