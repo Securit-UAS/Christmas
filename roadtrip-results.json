@@ -1934,6 +1934,271 @@
         "reviewNote": "WhatsApp export received 2 December, reviewed through 1 December 22:27 GMT. No fresh completed challenge claim or unresolved challenge. Emma reports purchasing additional travel insurance/winter sports and European breakdown cover, and offers hi-vis vests. Lee verifies his vehicle's European insurance/breakdown terms and roaming. John discusses eSIM, contingency radios, an alternative summit excursion and preparation. No discretionary planning awards approved; previous eight historical proposals remain pending.",
         "refereeRevision": "2026-11-21: corrected commentary and PRE-16 details following organiser clarification; no scoring change."
       }
+    },
+    {
+      "publishAt": "2026-12-08T08:00:00+01:00",
+      "results": {
+        "version": 1,
+        "updatedAt": "2026-12-08T08:00:00+01:00",
+        "dailySummary": "ALPS 2026 — THE SWISS ROLL DIPLOMATIC INCIDENT. I have examined Sara's Alpine-inspired trifle. It contains Swiss roll, a convincing snow-white summit and sufficient custard to destabilise a small glacier. Three photographs were submitted; Emma admired the construction and Lee confirmed it tasted good. The site mistook Sara for an unidentified competitor despite her being logged in; the referee apologises, and awards Redgwell 25 household points. The Christmas Eve Montenvers excursion is now genuinely booked: Lee completed payment for nine participants, and Emma settled her share. Apparently the adults have progressed from arguing about adopting Holly for a discount to buying legitimate tickets. John's sighting of a Swiss number plate on the M25 receives no points: no photograph, no claim, and not in Switzerland. Individual standings stay Lee 26, John 25, Emma 15, Dexter and Sarah 5. Households: Bewsey Wilkinson 40, Redgwell 45. Redgwell takes the lead on the strength of custard. An outcome the referee had not anticipated.",
+        "claims": [
+          {
+            "id": "pre01-20261115-john",
+            "challengeId": "PRE-01",
+            "participant": "John",
+            "status": "approved",
+            "timestamp": "2026-11-15T12:44:41+00:00",
+            "pointsAwarded": 6,
+            "confirmedBy": [],
+            "approvalMethod": "organiser-unchallenged",
+            "approvedBy": "John",
+            "challenged": false,
+            "note": "Duolingo score 8; 5 participation points and one earliest submission point."
+          },
+          {
+            "id": "pre01-20261115-emma",
+            "challengeId": "PRE-01",
+            "participant": "Emma",
+            "status": "approved",
+            "timestamp": "2026-11-15T12:44:53+00:00",
+            "pointsAwarded": 15,
+            "confirmedBy": [],
+            "approvalMethod": "organiser-unchallenged",
+            "approvedBy": "John",
+            "challenged": false,
+            "note": "Duolingo score 26; top comparable French practice submission."
+          },
+          {
+            "id": "pre01-20261115-lee",
+            "challengeId": "PRE-01",
+            "participant": "Lee",
+            "status": "approved",
+            "timestamp": "2026-11-15T16:01:34+00:00",
+            "pointsAwarded": 5,
+            "confirmedBy": [],
+            "approvalMethod": "organiser-unchallenged",
+            "approvedBy": "John",
+            "challenged": false,
+            "note": "Five written French expressions submitted in WhatsApp."
+          },
+          {
+            "id": "pre01-20261115-dexter",
+            "challengeId": "PRE-01",
+            "participant": "Dexter",
+            "status": "approved",
+            "timestamp": "2026-11-15T16:22:48+00:00",
+            "pointsAwarded": 5,
+            "confirmedBy": [
+              "John"
+            ],
+            "approvalMethod": "organiser-unchallenged",
+            "approvedBy": "John",
+            "challenged": false,
+            "note": "French-language video provided; organiser explicitly approved the unchallenged claim. Sound not AI-evaluated."
+          },
+          {
+            "id": "pre01-20261116-sarah",
+            "challengeId": "PRE-01",
+            "participant": "Sarah",
+            "status": "approved",
+            "timestamp": "2026-11-16T13:59:21+00:00",
+            "pointsAwarded": 5,
+            "confirmedBy": [
+              "John"
+            ],
+            "approvalMethod": "organiser-unchallenged",
+            "approvedBy": "John",
+            "challenged": false,
+            "note": "Submitted by Sara at 13:51; list at 13:59 includes Bonjour, Merci, Un, Deux, Tios, Quarter, Cinq, Je m'appelle Sara and a chicken-nuggets phrase. John confirmed at 14:09; organiser accepted uncontested entry. Participation credit; written text does not establish pronunciation."
+          },
+          {
+            "id": "pre11-20261116-lee",
+            "challengeId": "PRE-11",
+            "participant": "Lee",
+            "status": "approved",
+            "timestamp": "2026-11-16T20:45:02+00:00",
+            "pointsAwarded": 20,
+            "confirmedBy": [],
+            "approvalMethod": "context-reviewed",
+            "reviewedBy": "AI referee",
+            "reviewSource": "Joyeux Noel take 2 2026 WhatsApp export, 17 Nov 2026",
+            "reviewNotes": "Three mountain rescue facts and attached St Bernard illustration at 20:45 on 16 Nov. Required short written research demonstrated; no outstanding challenge in supplied export.",
+            "challenged": false,
+            "note": "Three facts on St Bernard rescues, all-weather UK mountain rescue volunteers and search dogs; photograph attached."
+          },
+          {
+            "id": "pre11-20261116-john",
+            "challengeId": "PRE-11",
+            "participant": "John",
+            "status": "approved",
+            "timestamp": "2026-11-16T23:09:28+00:00",
+            "pointsAwarded": 20,
+            "confirmedBy": [],
+            "approvalMethod": "context-reviewed",
+            "reviewedBy": "AI referee",
+            "reviewSource": "Joyeux Noel take 2 2026 WhatsApp export, 17 Nov 2026",
+            "reviewNotes": "Three first-person SAR preparedness lessons, accompanying field photograph at 23:09 on 16 Nov. Required written research demonstrated; no outstanding challenge in supplied export.",
+            "challenged": false,
+            "note": "Three SAR lessons: plan and equip properly, favour self-rescue, and question risky decisions; on-scene photograph attached."
+          },
+          {
+            "id": "pre02-20261120-lee",
+            "challengeId": "PRE-02",
+            "participant": "Lee",
+            "status": "approved",
+            "timestamp": "2026-11-20T19:11:14+00:00",
+            "pointsAwarded": 20,
+            "confirmedBy": [],
+            "approvalMethod": "context-reviewed",
+            "reviewedBy": "AI referee",
+            "reviewSource": "Joyeux Noel take 2 2026 WhatsApp export (5), 20 Nov 2026 19:11-19:13 with six photos",
+            "reviewNotes": "Photographs show meal preparation, cooking and people dining; Lee identifies the dish as chicken chasseur. No unresolved challenge in exported chat. Household challenge scored once for Redgwell.",
+            "challenged": false,
+            "note": "French food night: chicken chasseur cooked and enjoyed; six images."
+          },
+          {
+            "id": "pre16-20261120-john",
+            "challengeId": "PRE-16",
+            "participant": "John",
+            "status": "approved",
+            "timestamp": "2026-11-20T19:24:28+00:00",
+            "pointsAwarded": 40,
+            "confirmedBy": [
+              "Lee"
+            ],
+            "approvalMethod": "context-reviewed",
+            "reviewedBy": "AI referee",
+            "reviewSource": "Joyeux Noel take 2 2026 WhatsApp export (5), 20 Nov 2026 19:24-19:38, two Instagram reels and Lee's confirmation",
+            "reviewNotes": "Two shared Instagram reels were linked and Lee explicitly confirmed PRE-16. Organiser clarifies reels show Cat and Fiddle winter drive, roof-bar/roof-box fitting and snow-chain testing. Soundtrack and filming concept are additional organiser testimony, not independently verified footage. No unresolved objection; 40 household points upheld.",
+            "challenged": false,
+            "note": "PRE-16: two reels cover frosty Peak District drive to Cat and Fiddle, plus roof bars/box and snow-chain testing. John separately describes planned Last Christmas remix soundtrack and Cain's proposed drone filming. Lee confirmed original submission; full 40 household points, no extra award."
+          },
+          {
+            "id": "pre08-20261206-sarah",
+            "challengeId": "PRE-08",
+            "participant": "Sarah",
+            "status": "approved",
+            "timestamp": "2026-12-06T20:30:00+00:00",
+            "pointsAwarded": 25,
+            "confirmedBy": [
+              "Emma",
+              "Lee"
+            ],
+            "approvalMethod": "context-reviewed",
+            "reviewedBy": "AI referee",
+            "reviewSource": "WhatsApp group export 7 December; Sara posts 6 Dec 20:28–20:32 and photos 00003442–00003444",
+            "reviewNotes": "Three attached photos show a complete layered trifle with Swiss roll visible against the glass, creamy custard, white snowy topping and decorations. Sara identifies it as Alpine-inspired trifle; Lee says it was lovely and Emma compliments it. Her WhatsApp claim-button trouble does not invalidate the actual submission. No unresolved challenge.",
+            "challenged": false,
+            "note": "PRE-08 Alpine dessert: Swiss-roll trifle with a snowy whipped topping. Three photo exhibits; Emma and Lee positively acknowledge. Household points credited to Redgwell."
+          }
+        ],
+        "adjustments": [],
+        "awards": [
+          {
+            "id": "history-outbound-booking",
+            "recipient": "Emma",
+            "track": "individual",
+            "points": 20,
+            "reason": "Booked outbound travel and initial accommodation.",
+            "evidence": "Older family WhatsApp group, December 2025",
+            "date": "2025-12-19",
+            "status": "proposed"
+          },
+          {
+            "id": "history-accommodation",
+            "recipient": "Emma",
+            "track": "individual",
+            "points": 15,
+            "reason": "Coordinated accommodation and replacement arrangements.",
+            "evidence": "Older family WhatsApp group, 2025 to 2026",
+            "date": "2026-10-01",
+            "status": "proposed"
+          },
+          {
+            "id": "history-return-ferry",
+            "recipient": "Emma",
+            "track": "individual",
+            "points": 15,
+            "reason": "Organised return ferry arrangements and corrections.",
+            "evidence": "Older family WhatsApp group, September 2026",
+            "date": "2026-09-01",
+            "status": "proposed"
+          },
+          {
+            "id": "history-route-analysis",
+            "recipient": "John",
+            "track": "individual",
+            "points": 18,
+            "reason": "Researched France and Swiss routes, charging, tolls and cold-weather efficiency.",
+            "evidence": "Previous trip-planning conversations and chat",
+            "date": "2026-11-16",
+            "status": "proposed"
+          },
+          {
+            "id": "history-destination-research",
+            "recipient": "John",
+            "track": "individual",
+            "points": 12,
+            "reason": "Investigated chalet facilities, winter weather and local activities.",
+            "evidence": "Previous trip-planning conversations and chat",
+            "date": "2026-11-16",
+            "status": "proposed"
+          },
+          {
+            "id": "history-route-tolls",
+            "recipient": "Lee",
+            "track": "individual",
+            "points": 10,
+            "reason": "Investigated toll estimates, environmental zones and winter driving constraints.",
+            "evidence": "New group WhatsApp messages, 16 November 2026",
+            "date": "2026-11-16",
+            "status": "proposed"
+          },
+          {
+            "id": "history-local-supplies",
+            "recipient": "Lee",
+            "track": "individual",
+            "points": 10,
+            "reason": "Researched local shopping and Christmas meal supplies.",
+            "evidence": "Older family WhatsApp group",
+            "date": "2026-11-16",
+            "status": "proposed"
+          },
+          {
+            "id": "history-family-coordination",
+            "recipient": "Sarah",
+            "track": "individual",
+            "points": 5,
+            "reason": "Contributed to the family Christmas clothing arrangements.",
+            "evidence": "Older family WhatsApp group, October 2026",
+            "date": "2026-10-01",
+            "status": "proposed"
+          }
+        ],
+        "refereeAdjustments": [
+          {
+            "id": "ref-20261117-lee-timekeeping",
+            "participant": "Lee",
+            "points": 1,
+            "date": "2026-11-17",
+            "reason": "Spotted the referee's late morning results and called out the error.",
+            "approvedBy": "John",
+            "note": "Referee-awarded timekeeping recognition."
+          },
+          {
+            "id": "ref-20261117-john-blame",
+            "participant": "John",
+            "points": -1,
+            "date": "2026-11-17",
+            "reason": "Attempted to blame the AI referee for his own delayed update.",
+            "approvedBy": "John",
+            "note": "Good-natured referee comedy deduction; not a penalty for an operational mistake."
+          }
+        ],
+        "reviewThrough": "2026-12-06T20:33:05+00:00",
+        "reviewNote": "Full exported chat through 6 Dec 20:33. Sara's PRE-08 Alpine dessert with three photographs accepted. Lee confirmed the Mer de Glace 24 Dec booking and payment on 3 Dec, Emma paid her share 4 Dec. No new challenges or unresolved objections. John's Swiss-number-plate anecdote was unphotographed and pre-trip in UK, not FR-10. Discretionary planning scores not approved.",
+        "refereeRevision": "2026-11-21: corrected commentary and PRE-16 details following organiser clarification; no scoring change."
+      }
     }
   ]
 }
